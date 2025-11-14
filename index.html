@@ -18,7 +18,7 @@
 
             <div class="row">
                 <button class="btn secondary" id="saveBtn" title="Save work locally"><span>Save</span></button>
-                <button class="btn secondary" id="LoadBtn" title="Load work file"><span>Load</span></button>
+                <button class="btn secondary" id="loadBtn" title="Load work file"><span>Load</span></button>
 
                 <input id="openFile" type="file" accept="application/json" hidden>
             </div>
@@ -83,7 +83,7 @@
 
             <div class="row">
                 <button class="btn warn" id="runTests">Run with tests</button>
-                <button class="btn err">Clear log</button>
+                <button class="btn err" id="clearOut">Clear log</button>
             </div>
 
             <h3>Notes</h3>
@@ -95,6 +95,8 @@
     </main>
 
     <div class="footer">&copy; 2025 CodeEditor by Lovely - All rights reserved.</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.43.3/ace.js"></script>
 
     <script src="script.js"></script>
 </body>
